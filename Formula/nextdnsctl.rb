@@ -3,16 +3,16 @@ class Nextdnsctl < Formula
 
   desc "Bulk-edit, import and back up NextDNS denylists and allowlists"
   homepage "https://github.com/danielmeint/nextdnsctl"
-  url "https://files.pythonhosted.org/packages/4d/0d/419f816e5fdfad2b40a01b61109525231fee7e05f1d54de0e4cfcf7ba666/nextdnsctl-2.0.1.tar.gz"
-  sha256 "6e191b2d4ed33f07e816abe01688faa7a6274a228e0b8f1467dad5b894d5deb0"
+  url "https://files.pythonhosted.org/packages/f6/79/4a0b590ce44e8302443a8c20420603fae7f938b3a94092ba360bfedba233/nextdnsctl-2.1.0.tar.gz"
+  sha256 "f300e7b6ade4f986b25974461bb06282ccf58be7d9a29aaa4af0338976cdb2ff"
   license "MIT"
 
   depends_on "libyaml"
   depends_on "python@3.13"
 
   resource "certifi" do
-    url "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz"
-    sha256 "741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55"
+    url "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz"
+    sha256 "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
   end
 
   resource "charset-normalizer" do
