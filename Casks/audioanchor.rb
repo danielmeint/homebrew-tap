@@ -1,6 +1,8 @@
+# Source of truth for the cask in danielmeint/homebrew-tap. The release workflow
+# copies it there with version and sha256 rewritten to the published zip.
 cask "audioanchor" do
-  version "0.1.0"
-  sha256 "edb171e7f578d02bbe57ef4978a7c41a7219d91f00e215d3b04014786b1e47c3"
+  version "0.2.0"
+  sha256 "8756f1714122a8e382281e9ee8d28ab1249f56e8f8ca5a484b5df6dc69f34114"
 
   url "https://github.com/danielmeint/audioanchor/releases/download/v#{version}/AudioAnchor-#{version}.zip"
   name "AudioAnchor"
