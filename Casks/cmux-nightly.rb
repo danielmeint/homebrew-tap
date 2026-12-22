@@ -2,8 +2,7 @@ cask "cmux-nightly" do
   version "2.0.0-nightly.5101938540601,5101938540601"
   sha256 "8d32ea07927ee546722698c8d6cfe66fe91504909092d5c622812c82d4c9e9f8"
 
-  url "https://files-next.cmux.com/nightly-next/cmux-nightly-next-macos-arm64-#{version.csv.second}.dmg",
-      verified: "files-next.cmux.com/nightly-next/"
+  url "https://files-next.cmux.com/nightly-next/cmux-nightly-next-macos-arm64-#{version.csv.second}.dmg"
   name "cmux NIGHTLY"
   desc "Ghostty-based terminal with vertical tabs for AI coding agents (2.0 nightly)"
   homepage "https://www.cmux.dev/"
